@@ -1,0 +1,6 @@
+{
+  "name": "MKAI",
+  "description": "Premium computer training and academic tutoring academy in Tanzania, offering courses in computer skills, coding, digital marketing, and advanced biology & chemistry tutoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
